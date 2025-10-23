@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Источник"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:layout_marginBottom="15dp"
+        android:background="#E0E0E0"
+        android:padding="4dp">
+
+        <ToggleButton
+            android:id="@+id/btnStartHttp"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClickStart"
+            android:textOn="HTTP ✓"
+            android:textOff="HTTP"
+            android:textSize="11sp"
+            android:background="@drawable/toggle_button_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnStartStream"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClickStart"
+            android:textOn="Stream ✓"
+            android:textOff="Stream"
+            android:textSize="11sp"
+            android:background="@drawable/toggle_button_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnStartRaw"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClickStart"
+            android:textOn="Raw ✓"
+            android:textOff="Raw"
+            android:textSize="11sp"
+            android:background="@drawable/toggle_button_selector"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginBottom="20dp"
+        android:background="#E0E0E0"
+        android:padding="4dp">
+
+        <ToggleButton
+            android:id="@+id/btnStartSD"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClickStart"
+            android:textOn="SD ✓"
+            android:textOff="SD"
+            android:textSize="11sp"
+            android:background="@drawable/toggle_button_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnStartUri"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClickStart"
+            android:textOn="Uri ✓"
+            android:textOff="Uri"
+            android:textSize="11sp"
+            android:background="@drawable/toggle_button_selector"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Управление"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:layout_marginBottom="15dp"
+        android:background="#E0E0E0"
+        android:padding="4dp">
+
+        <ToggleButton
+            android:id="@+id/btnPause"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="Pause ✓"
+            android:textOff="Pause"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_control_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnResume"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="Play ✓"
+            android:textOff="Play"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_play_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="Stop ✓"
+            android:textOff="Stop"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_stop_selector"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Навигация"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:layout_marginBottom="15px"
+        android:background="#E0E0E0"
+        android:padding="4dp">
+
+        <ToggleButton
+            android:id="@+id/btnBackward"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="◀◀ ✓"
+            android:textOff="◀◀"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_nav_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnForward"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="▶▶ ✓"
+            android:textOff="▶▶"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_nav_selector"
+            android:textColor="@color/white" />
+
+        <ToggleButton
+            android:id="@+id/btnInfo"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:onClick="onClick"
+            android:textOn="Info ✓"
+            android:textOff="Info"
+            android:textSize="12sp"
+            android:background="@drawable/toggle_info_selector"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="10px">
+
+        <CheckBox
+            android:id="@+id/chbLoop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/loop"
+            android:textSize="14sp"
+            android:textColor="#333333" />
+
+    </LinearLayout>
+
+</LinearLayout>
